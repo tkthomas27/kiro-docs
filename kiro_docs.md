@@ -1,5 +1,5 @@
 # Kiro IDE Comprehensive Documentation
-*Compiled on December 04, 2026*
+*Compiled on December 05, 2026*
 
 ---
 # Get Started
@@ -72,7 +72,7 @@ IDEVS CodeCLIWebMobileCrew1
 
 ##### Download Kiro
 
-Go to [kiro.dev](https://kiro.dev) and download the installer for your operating system (macOS, Windows, or Linux).
+Go to [kiro.dev](https://kiro.dev) and download the installer for your operating system (macOS, Windows, or Linux). On Windows, most people want the User Installer. See [Windows: user or system installer](#windows-user-or-system-installer).
 
 2
 
@@ -97,6 +97,19 @@ You can [import your VS Code settings and extensions](https://kiro.dev/docs/upgr
 ##### Open a project
 
 From the welcome page, open a folder to start your first session. See [Your first project](https://kiro.dev/docs/getting-started/first-project/) for a guided walkthrough.
+
+#### Windows: user or system installer
+
+Kiro IDE on Windows comes as a User Installer and a System Installer, each for x64 and ARM64. The User Installer suits most people because it doesn't need administrator rights.
+
+| Installer | Use it to | Notes |
+| --- | --- | --- |
+| User Installer | Install Kiro for your own Windows account. | Doesn't need administrator rights. Installs to `%LOCALAPPDATA%\Programs\Kiro`. Updates are turned off if you run this install as administrator. |
+| System Installer | Install Kiro for every account on the machine. | Needs administrator rights. Installs to `C:\Program Files\Kiro`. |
+
+Both installers add `kiro` to your `PATH`. Open a new terminal after installing to use it. With either installer, each Windows user keeps their own settings, extensions, and sign-in.
+
+Both installers are on the [downloads page](https://kiro.dev/downloads/).
 
 ### Upgrading
 
@@ -213,7 +226,7 @@ For installation failures, network connectivity problems, sign-in errors, shell 
 
 - [Language support](https://kiro.dev/docs/guides/languages-and-frameworks/typescript-javascript-guide/) — environment setup per language
 
-Page updated:   November 24, 2026[Authentication](https://kiro.dev/docs/getting-started/authentication/)
+Page updated:   December 3, 2026[Authentication](https://kiro.dev/docs/getting-started/authentication/)
 
 ---
 
