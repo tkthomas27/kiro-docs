@@ -1,5 +1,5 @@
 # Kiro IDE Comprehensive Documentation
-*Compiled on December 11, 2026*
+*Compiled on December 12, 2026*
 
 ---
 # Get Started
@@ -582,6 +582,8 @@ These files are loaded into every Kiro interaction automatically. Use this mode 
 
 **Best for**: Workspace-wide standards, technology preferences, security policies, and coding conventions that apply universally.
 
+Always-included files use context in every interaction, so keep them short. In the IDE, the context usage indicator in the chat input warns you when one always-included file you wrote is over 40,000 characters, or when your always-included files together are over 100,000 characters. Hover over the indicator to open **Context Usage** and see the **Large always-included steering** warning. To clear it, shorten the files, or switch them to [auto inclusion](#auto-inclusion) and add a description. Only steering files you write count toward these limits. Steering from Powers, MCP servers, and your organization does not count.
+
 #### Conditional inclusion
 
 ```yaml
@@ -756,7 +758,7 @@ Only your feedback (the user who created the task) influences the agent's learni
 
 - [Custom Agents](https://kiro.dev/docs/custom-agents/) - Build specialized agents with tailored steering
 
-Page updated:   October 21, 2026[Best practices](https://kiro.dev/docs/specs/best-practices/)[Hooks](https://kiro.dev/docs/hooks/)
+Page updated:   December 11, 2026[Best practices](https://kiro.dev/docs/specs/best-practices/)[Hooks](https://kiro.dev/docs/hooks/)
 
 ---
 
