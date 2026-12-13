@@ -1,5 +1,5 @@
 # Kiro IDE Comprehensive Documentation
-*Compiled on December 12, 2026*
+*Compiled on December 13, 2026*
 
 ---
 # Get Started
