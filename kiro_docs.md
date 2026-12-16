@@ -1,5 +1,5 @@
 # Kiro IDE Comprehensive Documentation
-*Compiled on December 15, 2026*
+*Compiled on December 16, 2026*
 
 ---
 # Get Started
@@ -582,7 +582,7 @@ These files are loaded into every Kiro interaction automatically. Use this mode 
 
 **Best for**: Workspace-wide standards, technology preferences, security policies, and coding conventions that apply universally.
 
-Always-included files use context in every interaction, so keep them short. In the IDE, the context usage indicator in the chat input warns you when one always-included file you wrote is over 40,000 characters, or when your always-included files together are over 100,000 characters. Hover over the indicator to open **Context Usage** and see the **Large always-included steering** warning. To clear it, shorten the files, or switch them to [auto inclusion](#auto-inclusion) and add a description. Only steering files you write count toward these limits. Steering from Powers, MCP servers, and your organization does not count. In the CLI, a V3 session warns about the same limits above the prompt and in `/context show`; see [Viewing context usage](https://kiro.dev/docs/cli/chat/context/#viewing-context-usage).
+Always-included files use context in every interaction, so keep them short. In the IDE, the context usage indicator in the chat input warns you when one always-included file you wrote is over 40,000 characters, or when your always-included files together are over 100,000 characters. Hover over the indicator to open **Context Usage** and see the **Large always-included steering** warning. To clear it, shorten the files, or switch them to [auto inclusion](#auto-inclusion) and add a description. To hide these warnings in the IDE, turn off the `kiroAgent.steering.sizeWarnings` setting; open chats pick up the change when you reopen them. Only steering files you write count toward these limits. Steering from Powers, MCP servers, and your organization does not count. In the CLI, a V3 session warns about the same limits above the prompt and in `/context show`; see [Viewing context usage](https://kiro.dev/docs/cli/chat/context/#viewing-context-usage).
 
 #### Conditional inclusion
 
@@ -758,7 +758,7 @@ Only your feedback (the user who created the task) influences the agent's learni
 
 - [Custom Agents](https://kiro.dev/docs/custom-agents/) - Build specialized agents with tailored steering
 
-Page updated:   December 14, 2026[Best practices](https://kiro.dev/docs/specs/best-practices/)[Hooks](https://kiro.dev/docs/hooks/)
+Page updated:   December 15, 2026[Best practices](https://kiro.dev/docs/specs/best-practices/)[Hooks](https://kiro.dev/docs/hooks/)
 
 ---
 
@@ -833,6 +833,8 @@ IDECLIWeb
 
 Kiro provides a task execution interface for `tasks.md` files that displays real-time status updates. Tasks are updated as in-progress or completed, allowing you to efficiently track implementation progress.
 
+A task with sub-tasks completes only when its required sub-tasks are complete. Optional sub-tasks, marked with `*`, don't count. When Kiro completes the last required sub-task, it completes the parent task too.
+
 #### Running tasks in parallel
 
 When you run all tasks on a spec, Kiro analyzes your task list, figures out which tasks depend on each other, and runs independent tasks concurrently. For most feature specs, this cuts execution time significantly without any setup.
@@ -886,7 +888,7 @@ IDECLIWeb
 
 Go deeper into Kiro's Spec system with these guides:
 
-[Feature SpecsBuild new features with structured workflows.](https://kiro.dev/docs/specs/feature-specs/)[Quick SpecGenerate requirements, design, and tasks in one pass without approval gates.](https://kiro.dev/docs/specs/quick-spec/)[Analyze RequirementsCatch inconsistencies, ambiguities, and gaps in your requirements before design.](https://kiro.dev/docs/specs/analyze-requirements/)[Bugfix SpecsFix bugs surgically while preventing regressions.](https://kiro.dev/docs/specs/bugfix-specs/)[Best PracticesFAQs on best practices when working with specs.](https://kiro.dev/docs/specs/best-practices/)Page updated:   November 15, 2026[ACP integrations](https://kiro.dev/docs/acp/)[Feature Specs](https://kiro.dev/docs/specs/feature-specs/)
+[Feature SpecsBuild new features with structured workflows.](https://kiro.dev/docs/specs/feature-specs/)[Quick SpecGenerate requirements, design, and tasks in one pass without approval gates.](https://kiro.dev/docs/specs/quick-spec/)[Analyze RequirementsCatch inconsistencies, ambiguities, and gaps in your requirements before design.](https://kiro.dev/docs/specs/analyze-requirements/)[Bugfix SpecsFix bugs surgically while preventing regressions.](https://kiro.dev/docs/specs/bugfix-specs/)[Best PracticesFAQs on best practices when working with specs.](https://kiro.dev/docs/specs/best-practices/)Page updated:   December 15, 2026[ACP integrations](https://kiro.dev/docs/acp/)[Feature Specs](https://kiro.dev/docs/specs/feature-specs/)
 
 ---
 
