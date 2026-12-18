@@ -1,5 +1,5 @@
 # Kiro IDE Comprehensive Documentation
-*Compiled on December 17, 2026*
+*Compiled on December 18, 2026*
 
 ---
 # Get Started
@@ -1255,7 +1255,7 @@ Kiro CLI 3.0.0 or later is a single standalone `kiro-cli` binary: the desktop ap
 
 ### Start with what you need
 
-[Start a chatTalk to Kiro in your terminal, reference files, add images, and queue follow-up messages.](https://kiro.dev/docs/cli/chat/)[Choose an agent harnessSee which harness a launch starts, pick V3 or V2 for one run or as your default, and get back to V2.](https://kiro.dev/docs/cli/agent-harness/)[Terminal UIPanels, themes, keyboard shortcuts, and the fullscreen and voice modes built into the terminal interface.](https://kiro.dev/docs/cli/terminal-ui/)[Manage sessionsResume, search, and clean up local and cloud sessions, and branch a conversation with a tangent.](https://kiro.dev/docs/cli/chat/session-management/)[Automate with headless runsRun prompts non-interactively in scripts and CI/CD pipelines.](https://kiro.dev/docs/cli/headless/)[Connect an editor over ACPUse Kiro as the agent inside JetBrains IDEs, Zed, and other Agent Client Protocol clients.](https://kiro.dev/docs/cli/acp/)[Fix a problemMatch a symptom to the page that owns the fix.](https://kiro.dev/docs/cli/troubleshooting/)[Upgrade from CLI 2.xMove your sessions, agent configs, permissions, Hooks, and ACP clients to V3, one checked step at a time.](https://kiro.dev/docs/cli/v3/)[Code IntelligenceLanguage-aware code understanding and navigation.](https://kiro.dev/docs/tools/code-intelligence/)
+[Start a chatTalk to Kiro in your terminal, reference files, add images, and queue follow-up messages.](https://kiro.dev/docs/cli/chat/)[Choose an agent harnessSee which harness a launch starts, pick V3 or V2 for one run or as your default, and get back to V2.](https://kiro.dev/docs/cli/agent-harness/)[Terminal UIPanels, themes, keyboard shortcuts, and the fullscreen and voice modes built into the terminal interface.](https://kiro.dev/docs/cli/terminal-ui/)[Manage work in one terminalRun related sessions in tabs and panes, return to the session that needs you, and restore a saved project.](https://kiro.dev/docs/cli/kmux/)[Manage sessionsResume, search, and clean up local and cloud sessions, and branch a conversation with a tangent.](https://kiro.dev/docs/cli/chat/session-management/)[Automate with headless runsRun prompts non-interactively in scripts and CI/CD pipelines.](https://kiro.dev/docs/cli/headless/)[Connect an editor over ACPUse Kiro as the agent inside JetBrains IDEs, Zed, and other Agent Client Protocol clients.](https://kiro.dev/docs/cli/acp/)[Fix a problemMatch a symptom to the page that owns the fix.](https://kiro.dev/docs/cli/troubleshooting/)[Upgrade from CLI 2.xMove your sessions, agent configs, permissions, Hooks, and ACP clients to V3, one checked step at a time.](https://kiro.dev/docs/cli/v3/)[Code IntelligenceLanguage-aware code understanding and navigation.](https://kiro.dev/docs/tools/code-intelligence/)
 
 ### Which harness runs
 
@@ -1305,7 +1305,7 @@ The Kiro CLI is ideal for:
 
 - **Workflow Optimization**: Automate repetitive tasks with smart hooks
 
-Page updated:   November 3, 2026[Kiro for VS Code settings](https://kiro.dev/docs/extensions/vscode/settings/)[Setup & First Run](https://kiro.dev/docs/cli/setup/)
+Page updated:   December 17, 2026[Kiro for VS Code settings](https://kiro.dev/docs/extensions/vscode/settings/)[Setup & First Run](https://kiro.dev/docs/cli/setup/)
 
 ---
 
