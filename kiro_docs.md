@@ -1,5 +1,5 @@
 # Kiro IDE Comprehensive Documentation
-*Compiled on December 21, 2026*
+*Compiled on December 22, 2026*
 
 ---
 # Get Started
@@ -582,7 +582,7 @@ These files are loaded into every Kiro interaction automatically. Use this mode 
 
 **Best for**: Workspace-wide standards, technology preferences, security policies, and coding conventions that apply universally.
 
-Always-included files use context in every interaction, so keep them short. In the IDE, the context usage indicator in the chat input warns you when one always-included file you wrote is over 40,000 characters, or when your always-included files together are over 100,000 characters. Hover over the indicator to open **Context Usage** and see the **Large always-included steering** warning. To clear it, shorten the files, or switch them to [auto inclusion](#auto-inclusion) and add a description. To hide these warnings in the IDE, turn off the `kiroAgent.steering.sizeWarnings` setting; open chats pick up the change when you reopen them. Only steering files you write count toward these limits. Steering from Powers, MCP servers, and your organization does not count. In the CLI, a V3 session warns about the same limits above the prompt and in `/context show`; see [Viewing context usage](https://kiro.dev/docs/cli/chat/context/#viewing-context-usage).
+Always-included files use context in every interaction, so keep them short. Kiro IDE and Kiro for VS Code warn you when one always-included file you wrote is over 40,000 characters, or when your always-included files together are over 100,000 characters. In both editors, the warning appears on the context usage indicator in the chat input. Hover over the indicator to open **Context Usage** and see the **Large always-included steering** warning. To clear it, shorten the files, or switch them to [auto inclusion](#auto-inclusion) and add a description. To hide these warnings, turn off `kiroAgent.steering.sizeWarnings` in Kiro IDE or `kiroExtension.steering.sizeWarnings` in Kiro for VS Code. Reopen any chat that was already open to apply the change. Only steering files you write count toward these limits. Steering from Powers, MCP servers, and your organization does not count. In the CLI, a V3 session warns about the same limits above the prompt and in `/context show`; see [Viewing context usage](https://kiro.dev/docs/cli/chat/context/#viewing-context-usage).
 
 #### Conditional inclusion
 
@@ -758,7 +758,7 @@ Only your feedback (the user who created the task) influences the agent's learni
 
 - [Custom Agents](https://kiro.dev/docs/custom-agents/) - Build specialized agents with tailored steering
 
-Page updated:   December 15, 2026[Best practices](https://kiro.dev/docs/specs/best-practices/)[Hooks](https://kiro.dev/docs/hooks/)
+Page updated:   December 21, 2026[Best practices](https://kiro.dev/docs/specs/best-practices/)[Hooks](https://kiro.dev/docs/hooks/)
 
 ---
 
